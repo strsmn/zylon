@@ -1,0 +1,40 @@
+/**
+ * wrangler.jsonc — bindings for the zylon template.
+ *
+ * `vinext build` / `vinext deploy` reads this file, merges these bindings
+ * into the Worker config it generates, and handles `main`, `assets`, and the
+ * Workers static-assets wiring automatically. You normally never invoke
+ * `wrangler deploy` on its own — use `npm run deploy`.
+ *
+ * Matches the bindings of the production deployment this template was
+ * recovered from:
+ *   KV cache, Cloudflare Images, version metadata, nodejs_compat.
+ */
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+
+  // Change this to your own Worker name.
+  "name": "zylon",
+
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // KV cache used by the vinext runtime for ISR/prerender caching.
+  // Create yours with:  npx wrangler kv namespace create VINEXT_KV_CACHE
+  // then paste the printed id below.
+  "kv_namespaces": [
+    { "binding": "VINEXT_KV_CACHE", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }
+  ],
+
+  // Cloudflare Images binding (used for image optimization).
+  "images": { "binding": "IMAGES" }
+
+  // To attach a custom domain, uncomment and adjust:
+  // "routes": [{ "pattern": "www.example.com", "custom_domain": true }]
+  //
+  // Server-side secrets — set after first deploy, never in this file:
+  //   npx wrangler secret put GOOGLE_ANALYTICS_PROPERTY_ID
+  //   npx wrangler secret put GOOGLE_CLIENT_EMAIL
+  //   npx wrangler secret put GOOGLE_PRIVATE_KEY
+  //   npx wrangler secret put REVALIDATION_SECRET
+}

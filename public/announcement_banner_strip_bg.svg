@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192.4 5" preserveAspectRatio="none">
+<!-- SVG modified for Zylon Studio Monochrome/Cyan theme -->
+  <style type="text/css">.cls-0 {fill:url(#SVGID_1_);}</style>
+  <linearGradient id="SVGID_1_" x1="0" x2="192.4" y1="2.5" y2="2.5" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#E5E5E5" offset="0"/>
+    <stop stop-color="#FAFAFA" offset=".25"/>
+    <stop stop-color="#FFFFFF" offset=".5"/>
+    <stop stop-color="#FAFAFA" offset=".75"/>
+    <stop stop-color="#E5E5E5" offset="1"/>
+  </linearGradient>
+  <rect class="cls-0" x="0" width="192.4" height="5"/>
+</svg>

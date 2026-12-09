@@ -1,0 +1,8 @@
+# Local Cloudflare Worker secrets for `vinext dev` / `wrangler dev`.
+# Copy to `.dev.vars` (gitignored). These become `process.env.*` inside the
+# Worker in local development; in production set them with `wrangler secret put`.
+
+GOOGLE_ANALYTICS_PROPERTY_ID=
+GOOGLE_CLIENT_EMAIL=
+GOOGLE_PRIVATE_KEY=
+REVALIDATION_SECRET=

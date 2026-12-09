@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# wrangler / vinext
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# env — keep the .example file tracked
+.env
+.env.*
+!.env.example
+
+# misc
+*.log
+.DS_Store
